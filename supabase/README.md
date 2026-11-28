@@ -1,10 +1,7 @@
-# Enable cross-phone sync
+# Shared budget setup
 
-This planner's shared budget is publicly readable. Anyone who opens the app can see all items, planned amounts, and payment statuses. Only a phone with the editor key can change the shared budget.
+Anyone with the app link can view and edit this single shared birthday budget. There are no accounts or editor keys. Changes sync through Supabase and appear on other phones within a few seconds.
 
-1. In Supabase, run the local `private-setup.sql` file once. It creates private storage and the editor function. The file contains the editor key and is intentionally excluded from Git.
-2. Run `public-view.sql` in the same project to enable public, read-only viewing.
-3. Open the deployed planner on the phone you use to make changes, choose **Enable editing**, and paste the value from `sync-link-key.txt`. That phone will upload its local budget and keep changes in sync.
-4. Anyone can open the regular app URL to see the latest budget. Viewers do not need a key or a special link.
+In the Supabase project's SQL Editor, run `public-view.sql` once. This replaces the earlier key-protected RPCs with public read/write functions for the single shared budget. Then redeploy or wait for the app's Vercel deployment to finish.
 
-Keep the local editor setup files private and do not commit them. Public access is read-only; the editor key must stay private.
+The app exposes the budget to anyone who has its URL. Do not store personal or sensitive information in it.
