@@ -1,6 +1,6 @@
 # For Praise
 
-A small, private-in-spirit planner for Praise's birthday on 4 December 2026. The app has no login. Planner details are stored in the browser's local storage on the device where you open it.
+A simple budget planner for Praise's birthday on 4 December 2026. There is no login. It saves to the current device by default; optional cross-phone sync uses a private link and the Supabase project configured in the app.
 
 ## Run locally
 
@@ -15,4 +15,4 @@ npm run dev
 npm run build
 ```
 
-The budget, payments, tasks, shopping list, savings, itinerary, notes, and inspiration gallery are all editable in the app.
+To enable cross-phone sync, follow [the Supabase setup notes](supabase/README.md). Anyone with the private sync link can view and edit the budget.

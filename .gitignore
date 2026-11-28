@@ -7,3 +7,5 @@ dist/
 *.tsbuildinfo
 .DS_Store
 Thumbs.db
+supabase/private-setup.sql
+supabase/sync-link-key.txt
